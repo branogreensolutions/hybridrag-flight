@@ -35,7 +35,7 @@ pipeline {
             steps {
                 sh '''
                     .venv/bin/python -m py_compile ./*.py
-                    .venv/bin/python -W ignore::ResourceWarning -m unittest -v test_lab
+                    .venv/bin/python -W ignore::ResourceWarning -m unittest -v test_lab test_e1
                 '''
             }
         }
